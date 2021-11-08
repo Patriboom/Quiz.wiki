@@ -7,6 +7,7 @@ Quand tous les joueurs ont répondu, l'animateur fait apparaître la bonne répo
 
 
 Welcome to the Quiz wiki!
+
 Quiz gives you tools to animate your local - or on line - quiz game.
 You'll need first to determinate an animator ( and - of course - have prepared some questions ).
 The animator will chose the questions and submit questions to players.
