@@ -6,6 +6,8 @@ Les joueurs verront tous en même temps la question choisie par l'animateur.  Il
 Quand tous les joueurs ont répondu, l'animateur fait apparaître la bonne réponse à l'écran des joueurs. Tous les joueurs voient la bonne réponse simultanément.
 
 
+
+
 Welcome to the Quiz wiki!
 
 Quiz gives you tools to animate your local - or on line - quiz game.
