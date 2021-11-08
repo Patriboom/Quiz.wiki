@@ -1,4 +1,4 @@
-Bienvenue au wiki de Quiz!
+## Bienvenue au wiki de Quiz!
 
 Quiz vous permet d'animer un jeu questionnaire en ligne.
 Il faut désigner un animateur qui choisira les questions et les soumettra aux joueurs.
@@ -8,7 +8,7 @@ Quand tous les joueurs ont répondu, l'animateur fait apparaître la bonne répo
 
 
 
-Welcome to the Quiz wiki!
+## Welcome to the Quiz wiki!
 
 Quiz gives you tools to animate your local - or on line - quiz game.
 You'll need first to determinate an animator ( and - of course - have prepared some questions ).
